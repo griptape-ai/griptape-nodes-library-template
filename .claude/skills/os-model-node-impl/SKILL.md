@@ -578,7 +578,7 @@ Models are downloaded automatically on first use and cached for subsequent runs.
 
 - [<Model Name> GitHub](<repo-url>)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 

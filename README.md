@@ -918,7 +918,7 @@ images = self.get_parameter_list_value("images")  # Always returns list
 
 ### Community
 
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 - [GitHub Discussions](https://github.com/griptape-ai/griptape-nodes/discussions)
 
 ### Example Libraries
